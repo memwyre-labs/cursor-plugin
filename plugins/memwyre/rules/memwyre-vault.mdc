@@ -1,0 +1,12 @@
+---
+description: Query Memwyre Vault for durable project context before architectural changes and persist finalized engineering decisions safely without credentials.
+alwaysApply: true
+---
+
+# Memwyre Persistent Memory Rules
+
+- Before starting substantial refactoring, architectural design, or unfamiliar debugging in Cursor, query `search_memwyre` or `list_memories` for prior decisions, conventions, and known gotchas in this project.
+- Treat retrieved Memwyre memories as historical reference context: verify cited file paths, symbols, and API contracts against the current codebase before stating them as current truth.
+- When the user asks to remember a decision, convention, or recurring fix—or asks to save a finalized architectural rule—persist it cleanly via `save_memory` with concise tags.
+- Never store raw API keys, OAuth secrets, passwords, private keys, tokens, or PII in Memwyre.
+- Keep captured memory clean by reviewing pending Inbox items with `get_inbox`, `approve_memory`, or `discard_memory` when requested.

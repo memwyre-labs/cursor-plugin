@@ -1,0 +1,17 @@
+{
+  "name": "memwyre-marketplace",
+  "owner": {
+    "name": "Memwyre",
+    "email": "support@memwyre.tech"
+  },
+  "metadata": {
+    "description": "Official Memwyre plugin marketplace for Cursor — persistent shared AI memory over OAuth 2.1 Streamable HTTP MCP."
+  },
+  "plugins": [
+    {
+      "name": "memwyre",
+      "source": "./plugins/memwyre",
+      "description": "Persistent cross-session memory, semantic recall, project facts, and Inbox governance for Cursor powered by Memwyre MCP."
+    }
+  ]
+}

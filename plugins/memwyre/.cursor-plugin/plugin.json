@@ -1,0 +1,36 @@
+{
+  "name": "memwyre",
+  "displayName": "Memwyre",
+  "description": "Persistent cross-session AI memory vault for Cursor — semantic recall, project facts, synced documents, and Inbox governance over OAuth 2.1 MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Himansh Shivhare",
+    "email": "support@memwyre.tech"
+  },
+  "publisher": "Memwyre",
+  "homepage": "https://memwyre.tech",
+  "repository": "https://github.com/memwyre-labs/cursor-plugin",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "memory",
+    "persistent-memory",
+    "mcp",
+    "context",
+    "knowledge-base",
+    "rag",
+    "memwyre"
+  ],
+  "category": "productivity",
+  "tags": [
+    "memory",
+    "mcp",
+    "productivity",
+    "context"
+  ],
+  "rules": "./rules/",
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
